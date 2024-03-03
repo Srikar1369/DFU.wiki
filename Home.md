@@ -1,1 +1,1 @@
-Welcome to the DFU wiki!
+![](www.google.com)Welcome to the DFU wiki!
