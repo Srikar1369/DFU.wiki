@@ -1,4 +1,4 @@
-![](www.google.com)Welcome to the DFU wiki!
+![](www.google.com)Predicting Diabetic Foot Ulcers using Thermal Cameras and Deep Learning models.
 
 Diabetic foot ulcers develop for up to 1 in 3 patients with diabetes. While ulcers are costly to manage
 and often necessitate an amputation, they are preventable if intervention is initiated early. However,
